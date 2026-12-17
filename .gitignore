@@ -1,0 +1,26 @@
+
+# NetBeans generated files
+/build/
+/dist/
+/nbdist/
+/nbbuild/
+/nbproject/private/
+
+# IDE files
+/.idea/
+/.vscode/
+
+# Java compiled files
+*.class
+
+# Logs
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
